@@ -1,0 +1,122 @@
+ * {
+     margin: 0;
+     padding: 0;
+     font-family: "Poppins";
+     font-weight: 600;
+     box-sizing: border-box, !important;
+     
+ }
+    body {
+  overflow-x: hidden;
+}   
+
+
+ a{
+     text-decoration: none;
+     color: grey;
+     transition: all 0.3s ease;
+
+ }
+ 
+ ul li a:hover {
+    color: #4361ee;
+
+}
+ 
+
+ .hero {
+    
+     background: linear-gradient(to right, #4361ee 0%, #3a0ca3 100%);  
+     border-end-end-radius: 60px;   
+     border-bottom-left-radius: 60px;  
+          
+   
+ }
+
+
+
+ /* Text column */
+ .text-content {
+
+     color: white;
+    
+
+ }
+
+ 
+
+ .hero-btn .btn1,
+ .hero-btn .btn2 {
+     padding: 13px 20px;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+     transition: all 0.3s ease;
+
+ }
+
+ .hero-btn .btn1 {
+     color: #3e60f5;
+     background-color: #4060ee;
+
+
+
+ }
+
+ .hero-btn .btn2 {
+     background-color: #4362ee46;
+     border: 2px solid #ffffff8c;
+     color: #ffffff9b;
+     background-color: #2346df7d;
+     transition: all 0.5s ease;
+     border: 1px solid #4361ee;
+
+ }
+
+
+ h1 {
+     line-height: 1.5;
+     font-size: 40px;
+ }
+  ul{
+     list-style: none;
+     transition: all 0.3s ease;
+      
+ }
+
+ .hero-btn .btn1:hover {
+     background: #5b03fd;
+     color: #fff;
+     transform: translateY(-3px);
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.939);
+ }
+
+ .hero-btn .btn2:hover {
+     background-color: #4361ee;
+     color: white;
+     transform: translateY(-3px);
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.939);
+ }
+ .hero-image {
+     padding: 0 !important;
+     margin: 0 !important;
+     
+ }
+ 
+
+ 
+
+ .card-1,.card-2,.card-3 {
+     filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.25));
+     transition: all 0.3s ease;
+    
+
+ }
+
+ .card-1:hover,.card-2:hover,.card-3:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 4px 4px rgba(0, 0, 0, 0.212); /*box-shadow: offset-x ( left-right direction) offset-y (  top-bottom direction) blur-radius color;*/}
+
+     .card-3{
+         background-color: #f8f9fa;
+     }
